@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f6f4">
+<title>EF-01 文明环带 · 终末地 F1 三维展厅</title>
+<meta name="description" content="旋转查看终末地工业与罗德岛制药的 EF-01 赛车，探索「文明环带」涂装与车身上的合作伙伴。非官方同人企划。">
+<meta property="og:title" content="EF-01 文明环带 · 终末地 F1 三维展厅">
+<meta property="og:image" content="https://goudomahan.github.io/Endfield-F1/images/launch.png">
+<link rel="icon" type="image/svg+xml" href="showroom/badge.svg">
+<link rel="stylesheet" href="showroom/style.css">
+<script type="module" src="showroom/app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+<defs>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4 20 12 6 20Z" fill="currentColor"/></symbol>
+<symbol id="stop" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="m15 4-8 8 8 8"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></symbol>
+<symbol id="orbit" viewBox="0 0 24 24"><path d="M6 8C-1 10 0 15 8 16m8 0c9-1 10-6 1-8M4 5l3 3-2 4"/><path d="M9 4h6v16H9z" stroke-dasharray="2 2"/></symbol>
+<symbol id="focus" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="wide" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6m0 6v6h-6M3 15v6h6M3 3l6 6m6 6 6 6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="light" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="m12 2 10 10-10 10L2 12Z"/><circle cx="12" cy="12" r="2.5"/></symbol>
+</defs></svg>
+<header>
+ <a class="brand" href="#showroom" aria-label="Endfield F1 展厅首页"><img src="showroom/badge.svg" alt=""><span>ENDFIELD<small>MOTORSPORT</small></span></a>
+ <nav aria-label="主导航">
+  <a href="#showroom" aria-current="page">三维展厅<small>Showroom</small></a>
+  <a href="#livery">涂装解析<small>Livery</small></a>
+  <a href="#partners">合作档案<small>Partners</small></a>
+  <a href="#gallery">影像资料<small>Gallery</small></a>
+ </nav>
+ <a class="film" href="https://www.bilibili.com/video/BV11N2bzsEMc/" target="_blank" rel="noopener"><svg><use href="#play"/></svg>观看试片<svg><use href="#arrow"/></svg></a>
+</header>
+<main>
+ <section id="showroom" aria-label="三维展厅">
+  <div class="land" aria-hidden="true"><svg id="contour" viewBox="0 0 850 410" preserveAspectRatio="xMaxYMin slice"></svg><div class="horizon"></div></div>
+  <div class="stage" id="stage">
+   <img id="poster" src="showroom/plates/hero.webp" alt="EF-01 赛车前方斜视图" fetchpriority="high">
+   <canvas id="car" tabindex="0" aria-label="EF-01 三维模型。方向键旋转，加减键缩放，Home 键复位。" aria-describedby="guide"></canvas>
+   <div id="pins" hidden></div>
+  </div>
+  <div class="identity">
+    <h1><svg viewBox="0 0 353 78" role="img" aria-label="EF-01"><g transform="translate(16 2) skewX(-12)" fill="currentColor" stroke="none" fill-rule="evenodd">
+     <path d="M0 0H79L76 15H22V29H71V44H22V59H78V74H0Z M86 0H164L161 15H109V31H155V46H109V74H86Z M161 32H199L196 47H158Z M219 0H284L294 10V60L280 74H215L205 64V14ZM232 16L227 21V54L231 58H267L272 53V20L268 16Z M302 12L320 0H336V74H313V21L302 26Z"/>
+    </g></svg></h1>
+    <p><strong>文明环带</strong><span>终末地工业 × 罗德岛制药</span></p>
+  </div>
+  <div class="version" aria-hidden="true"><i></i>EF-01 &nbsp; / &nbsp; 03</div>
+  <div class="tools" aria-label="视图工具">
+   <button id="lightBtn" title="切换明暗展厅" aria-label="切换明暗展厅" aria-pressed="false"><svg><use href="#light"/></svg></button>
+   <button id="zoomIn" title="放大" aria-label="放大"><svg><use href="#plus"/></svg></button>
+   <button id="zoomOut" title="缩小" aria-label="缩小"><svg><use href="#minus"/></svg></button>
+   <button id="reset" title="复位" aria-label="复位"><svg><use href="#focus"/></svg></button>
+   <button id="wideBtn" title="沉浸模式" aria-label="切换沉浸模式" aria-pressed="false"><svg><use href="#wide"/></svg></button>
+  </div>
+  <div class="loading" role="status" id="loading"><span id="message">正在载入三维赛车</span><div id="track"><i></i></div><button id="retry" hidden>重新载入</button></div>
+  <div class="console">
+   <div class="controls">
+    <button id="spinBtn" aria-pressed="false"><svg><use href="#play"/></svg><span>自动环绕</span></button>
+    <div id="guide"><svg><use href="#orbit"/></svg><span class="pointer">拖动旋转　滚轮缩放　Shift + 拖动平移</span><span class="touch">单指旋转　双指缩放与平移</span></div>
+    <button id="markBtn" aria-pressed="false"><svg><use href="#pin"/></svg>车身标注</button>
+   </div>
+   <div id="cameras" role="group" aria-label="选择机位"></div>
+  </div>
+  <noscript>请开启 JavaScript 体验三维展厅，或<a href="https://github.com/GoudoMahan/Endfield-F1/blob/main/images/README.md">查看静态图册</a>。</noscript>
+ </section>
+ <section id="archive" hidden>
+   <div class="visual">
+    <div id="photoFrame"><img alt="" id="photo"><div id="locator" hidden></div></div>
+    <div id="pictureBar">
+     <button id="prevBtn" aria-label="上一项"><svg><use href="#prev"/></svg></button>
+     <span id="counter"></span>
+     <button id="nextBtn" aria-label="下一项"><svg><use href="#next"/></svg></button>
+     <a id="full" href="images/launch.png" target="_blank" rel="noopener">查看原图<svg><use href="#arrow"/></svg></a>
+    </div>
+   </div>
+   <article>
+    <div class="summary" aria-live="polite"><div id="category"></div><h2 id="headline"></h2><p id="copy"></p><a id="read" target="_blank" rel="noopener">详细资料<svg><use href="#arrow"/></svg></a></div>
+    <div id="choices" role="group" aria-label="选择展项"></div>
+   </article>
+ </section>
+</main>
+<footer><span>终末地 F1 <i></i> 非官方同人企划</span><a href="https://github.com/GoudoMahan/Endfield-F1/blob/main/CREDITS.md" target="_blank" rel="noopener">模型署名</a><a href="https://github.com/GoudoMahan/Endfield-F1" target="_blank" rel="noopener">GitHub <svg><use href="#arrow"/></svg></a></footer>
+</body></html>
