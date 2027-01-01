@@ -4,9 +4,13 @@
 
 Endfield F1 是取材于《明日方舟：终末地》和《明日方舟》的同人企划。故事以现实 F1 为舞台。终末地工业组建新车队，带来首款赛车 **EF-01**，罗德岛制药成为这支新车队的独家冠名赞助商。
 
+**[进入 EF-01 三维展厅 ↗](https://goudomahan.github.io/Endfield-F1/)**　·　[涂装解析](https://goudomahan.github.io/Endfield-F1/#livery)　·　[合作档案](https://goudomahan.github.io/Endfield-F1/#partners)　·　[影像资料](https://goudomahan.github.io/Endfield-F1/#gallery)
+
+电脑上拖动旋转、滚轮缩放。手机上单指旋转、双指缩放或平移。打开「车身标注」，点选车鼻、侧箱或背鳍上的黄点即可查看设计细节。
+
 **[▶ 在哔哩哔哩观看《罗德岛·终末地 F1 车队 赛车 EF-01》](https://www.bilibili.com/video/BV11N2bzsEMc/)**　·　Mo_Han136　·　3 段试片，共 1 分 08 秒
 
-![深色摄影棚中的 EF-01，黄色侧箱和白色发动机罩上分别印着终末地工业与罗德岛制药](images/launch.png)
+[![点击进入 EF-01 三维展厅。深色摄影棚里的黄色侧箱和白色发动机罩分别印着终末地工业与罗德岛制药](images/launch.png)](https://goudomahan.github.io/Endfield-F1/)
 
 [整车图册](images/README.md)　·　[涂装设计](docs/livery.md)　·　[合作伙伴](docs/partners.md)　·　[制作手记](docs/making-of.md)　·　[来源与署名](CREDITS.md)
 
