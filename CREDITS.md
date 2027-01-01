@@ -21,7 +21,9 @@
 
 [EF-01 三维展厅](https://goudomahan.github.io/Endfield-F1/)使用第三版展示车的网页副本，缩小了贴图并压缩模型数据。模型内保留原作者署名、原作与许可链接和改动记录。实时光照和棚拍渲染略有不同，涂装细节可对照[高清图册](images/README.md)。
 
-浏览器会下载网页展示模型。Blender 制作母版、原始高清 GLB 和可编辑涂装图稿未收录。
+## 下载素材
+
+[第三版公开素材包](https://github.com/GoudoMahan/Endfield-F1/releases/tag/ef01-v03)含带贴图的高清 GLB 与配套涂装。SVG 为已转曲的车身部件图稿，PNG 取自高清 GLB 的内嵌贴图。两个压缩包均附 `CREDITS.txt` 和校验清单。Blender 制作母版、独立品牌标识库和字体文件未随包发布。
 
 ## 使用范围
 

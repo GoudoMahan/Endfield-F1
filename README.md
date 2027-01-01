@@ -4,7 +4,7 @@
 
 Endfield F1 是取材于《明日方舟：终末地》和《明日方舟》的同人企划。故事以现实 F1 为舞台。终末地工业组建新车队，带来首款赛车 **EF-01**，罗德岛制药成为这支新车队的独家冠名赞助商。
 
-**[进入 EF-01 三维展厅 ↗](https://goudomahan.github.io/Endfield-F1/)**　·　[涂装解析](https://goudomahan.github.io/Endfield-F1/#livery)　·　[合作档案](https://goudomahan.github.io/Endfield-F1/#partners)　·　[影像资料](https://goudomahan.github.io/Endfield-F1/#gallery)
+**[进入 EF-01 三维展厅 ↗](https://goudomahan.github.io/Endfield-F1/)**　·　**[模型与涂装下载](https://goudomahan.github.io/Endfield-F1/downloads.html)**　·　[涂装解析](https://goudomahan.github.io/Endfield-F1/#livery)　·　[合作档案](https://goudomahan.github.io/Endfield-F1/#partners)　·　[影像资料](https://goudomahan.github.io/Endfield-F1/#gallery)
 
 电脑上拖动旋转、滚轮缩放。手机上单指旋转、双指缩放或平移。打开「车身标注」，点选车鼻、侧箱或背鳍上的黄点即可查看设计细节。
 
@@ -13,6 +13,15 @@ Endfield F1 是取材于《明日方舟：终末地》和《明日方舟》的�
 [![点击进入 EF-01 三维展厅。深色摄影棚里的黄色侧箱和白色发动机罩分别印着终末地工业与罗德岛制药](images/launch.png)](https://goudomahan.github.io/Endfield-F1/)
 
 [整车图册](images/README.md)　·　[涂装设计](docs/livery.md)　·　[合作伙伴](docs/partners.md)　·　[制作手记](docs/making-of.md)　·　[来源与署名](CREDITS.md)
+
+## 下载 EF-01
+
+| 第三版「文明环带」 | 包含内容 |
+| --- | --- |
+| [高清赛车模型 · ZIP · 7.88 MiB](https://github.com/GoudoMahan/Endfield-F1/releases/download/ef01-v03/EF-01-v03-Model-GLB.zip) | GLB，内嵌 20 张贴图，四个车轮有独立轴心。只需整车时下载此包即可。 |
+| [车身涂装素材 · ZIP · 3.48 MiB](https://github.com/GoudoMahan/Endfield-F1/releases/download/ef01-v03/EF-01-v03-Livery-SVG-PNG.zip) | 20 份可编辑 SVG、20 张原尺寸 PNG 和材质表。解压后打开 `index.html` 按部件查找。 |
+
+[发行说明](https://github.com/GoudoMahan/Endfield-F1/releases/tag/ef01-v03)　·　[SHA-256 校验清单](https://github.com/GoudoMahan/Endfield-F1/releases/download/ef01-v03/SHA256SUMS.txt)　·　[署名与使用范围](CREDITS.md)
 
 ## EF-01 · 文明环带
 
